@@ -21,6 +21,10 @@ body {
   font-size: 25px;
 }
 
+.hero__input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
 .hero__list {
   width: 50px;
   font-size: 25px;
