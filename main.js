@@ -1,11 +1,14 @@
 import { add } from './js/add.js';
 import { division } from './js/division.js';
+import { getOperandValues } from './js/getOperandValues.js';
 import { multiplication } from './js/multiplication.js';
 import { subtraction } from './js/subtraction.js';
 import { form, operator, OPERATORS } from './js/view.js';
 
 form.addEventListener('submit', (e) => {
   e.preventDefault();
+
+  getOperandValues();
 
   switch (operator.value) {
     case OPERATORS.ADD:

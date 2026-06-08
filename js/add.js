@@ -1,10 +1,8 @@
+import { valueFirstOperand, valueSecondOperand } from './getOperandValues.js';
 import { render } from './render.js';
 import { firstOperand, secondOperand } from './view.js';
 
 export function add() {
-  const valueFirstOperand = Number(firstOperand.value);
-  const valueSecondOperand = Number(secondOperand.value);
-
   const sum = valueFirstOperand + valueSecondOperand;
 
   render(sum);
