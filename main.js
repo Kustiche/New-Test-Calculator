@@ -1,4 +1,5 @@
 import { add } from './js/add.js';
+import { multiplication } from './js/multiplication.js';
 import { subtraction } from './js/subtraction.js';
 import { form, operator, OPERATORS } from './js/view.js';
 
@@ -11,6 +12,9 @@ form.addEventListener('submit', (e) => {
       break;
     case OPERATORS.MINUS:
       subtraction();
+      break;
+    case OPERATORS.MULTIPLICATION:
+      multiplication();
       break;
   }
 });

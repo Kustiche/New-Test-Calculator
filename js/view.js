@@ -1,7 +1,7 @@
 export const OPERATORS = {
   ADD: '+',
   MINUS: '-',
-  MULTIPLY: '*',
+  MULTIPLICATION: '*',
   DIVISION: '/',
 };
 
